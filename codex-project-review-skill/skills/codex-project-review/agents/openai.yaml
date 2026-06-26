@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codex Project Review"
+  short_description: "Review Codex project work, diagnose issues, and turn lessons into workflow improvements."
+  default_prompt: "Use $codex-project-review to review recent Codex project work, diagnose project and runtime issues, and produce workflow improvement actions."
+  brand_color: "#2563EB"
+policy:
+  allow_implicit_invocation: true
